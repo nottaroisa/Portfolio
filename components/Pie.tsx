@@ -11,7 +11,7 @@ export function Pie() {
             Créditos y licencias
           </Link>
         </p>
-        <p>Hecho con Next.js, Tailwind y framer-motion. Los caracteres se dibujan en un canvas.</p>
+        <p>Hecho con Next.js, Tailwind y framer-motion.</p>
       </div>
     </footer>
   );

@@ -9,7 +9,7 @@ type Estado = "listo" | "copiado" | "error";
 const avisos: Record<Estado, string> = {
   listo: "clic para copiar",
   copiado: "copiado",
-  error: "no se pudo copiar: usa «Escríbeme un correo»",
+  error: "no se pudo copiar. Usa «Escríbeme un correo»",
 };
 
 // El correo en grande: al pulsarlo se copia y el aviso de al lado se descifra
@@ -37,7 +37,6 @@ export function CopiarCorreo({ correo }: { correo: string }) {
   return (
     <div>
       <p className="text-[13px] text-tinta-suave">
-        correo ·{" "}
         <span role="status" className={estado === "copiado" ? "text-cobalto" : undefined}>
           <Descifrar key={estado} texto={avisos[estado]} lanzarAl={estado === "listo" ? undefined : "montar"} />
         </span>

@@ -39,8 +39,7 @@ export function Contacto() {
               <Descifrar texto="Descargar CV (PDF)" />
             </EnlaceConIcono>
           </div>
-          <p className="mt-3 text-[13px] text-tinta-suave">
-            ¿Usas Gmail?{" "}
+          <p className="mt-3 text-[13px]">
             <a href={gmailPreparado} target="_blank" rel="noopener noreferrer" className="inline-block py-1 text-cobalto underline underline-offset-4">
               Escríbeme desde Gmail<span aria-hidden="true"> ↗</span>
             </a>
@@ -50,10 +49,7 @@ export function Contacto() {
         <dl className="text-[14px]">
           <div className="grid grid-cols-[5.5rem_1fr] gap-3 border-t border-linea py-3">
             <dt className="text-cobalto">estado</dt>
-            <dd className="flex items-baseline gap-2.5">
-              <span aria-hidden="true" className="punto-vivo translate-y-[-0.1em]" />
-              {perfil.estado}
-            </dd>
+            <dd>{perfil.estado}</dd>
           </div>
           <div className="grid grid-cols-[5.5rem_1fr] gap-3 border-y border-linea py-3">
             <dt className="text-cobalto">redes</dt>

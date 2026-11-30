@@ -15,7 +15,7 @@ function codigoDeBarras(semilla: string) {
 export function Comunidades() {
   return (
     <section aria-labelledby="comunidades">
-      <Cabecera id="comunidades" titulo="Comunidades" nota="Donde aprendo fuera del aula." />
+      <Cabecera id="comunidades" titulo="Comunidades" />
       <ul className="grid gap-x-12 gap-y-16 pt-12 mx-auto max-w-5xl sm:grid-cols-2">
         {comunidades.map((c, i) => (
           <li key={c.nombre} className="min-w-0">
@@ -28,8 +28,7 @@ export function Comunidades() {
               <span aria-hidden="true" className="absolute bottom-full left-1/2 h-12 w-[3px] -translate-x-1/2 bg-cobalto" />
               <span aria-hidden="true" className="absolute left-1/2 top-3 h-2.5 w-14 -translate-x-1/2 rounded-full bg-papel" />
 
-              <p className="text-[13px] text-cobalto">{c.papel}</p>
-              <h3 className="mt-1 font-serif text-[clamp(2.8rem,5vw,4.2rem)] leading-none transition-colors group-hover:text-cobalto">{c.nombre}</h3>
+              <h3 className="font-serif text-[clamp(2.8rem,5vw,4.2rem)] leading-none transition-colors group-hover:text-cobalto">{c.nombre}</h3>
               <p className="mt-4 max-w-[46ch] text-[15px] leading-relaxed">{c.detalle}</p>
               <ul className="mt-4 flex flex-wrap gap-x-5 text-[14px]">
                 {c.enlaces.map((e) => (

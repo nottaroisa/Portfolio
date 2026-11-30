@@ -27,7 +27,7 @@ export function Creditos() {
   return (
     <div className="mt-16">
       <h3 className="text-center font-serif text-[clamp(1.8rem,3vw,2.6rem)] italic leading-none">Créditos</h3>
-      <p className="mt-2 text-center text-[13px] text-tinta-suave">Marcas con las que he trabajado, sus vídeos y su web.</p>
+      <p className="mt-2 text-center text-[13px] text-tinta-suave">Marcas con las que he trabajado.</p>
 
       <ul aria-label="Marcas con las que he trabajado" className="mt-8 border-t border-linea">
         {contenido.marcas.map((m) => (

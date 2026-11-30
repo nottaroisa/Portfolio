@@ -16,13 +16,13 @@ test("en el móvil la portada no se desborda a lo ancho", async ({ page }) => {
 test.describe("en una tablet táctil", () => {
   test.use({ viewport: { width: 820, height: 1180 }, hasTouch: true, isMobile: true });
 
-  test("la portada invita a tocar, no a mover el ratón", async ({ page }) => {
+  test("la portada invita a bajar y no habla de un ratón que no hay", async ({ page }) => {
     // Dada la portada en una tablet sin ratón,
     await page.goto("/");
     const portada = page.getByRole("region", { name: "Portada" });
 
-    // entonces la pista habla de tocar y no de un ratón que no hay.
-    await expect(portada.getByText(/Toca/)).toBeVisible();
-    await expect(portada.getByText(/Mueve el ratón/)).toBeHidden();
+    // entonces la pista invita a bajar y no menciona el ratón.
+    await expect(portada.getByText("Baja para ver mi nombre.")).toBeVisible();
+    await expect(portada.getByText(/ratón/)).toBeHidden();
   });
 });

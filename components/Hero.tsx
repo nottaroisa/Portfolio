@@ -111,12 +111,7 @@ export function Hero() {
           <p className="max-w-[38ch] bg-papel px-2 py-1 leading-relaxed">
             Estudio 2º de Desarrollo de Aplicaciones Multiplataforma. {perfil.lema}
           </p>
-          <p className="bg-papel px-2 py-1 text-tinta-suave">
-            {/* Según haya ratón o no, no según el ancho: una tablet también es táctil. */}
-            <span className="hidden [@media(hover:hover)_and_(pointer:fine)]:inline">Mueve el ratón: el ASCII te sigue. </span>
-            <span className="[@media(hover:hover)_and_(pointer:fine)]:hidden">Toca la pantalla: el ASCII responde. </span>
-            Baja para ver mi nombre.
-          </p>
+          <p className="bg-papel px-2 py-1 text-tinta-suave">Baja para ver mi nombre.</p>
         </m.div>
       </div>
     </section>

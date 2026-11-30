@@ -121,7 +121,7 @@ test("cada proyecto cuenta mi rol real, y el moodboard solo enlaza a su reposito
   await page.goto("/proyectos/food-delivery-java");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("FoodDeliveryJava");
   await expect(page.getByRole("link", { name: "Ver el código en GitHub" })).toHaveAttribute("href", "https://github.com/nottaroisa/FoodDeliveryJava");
-  await expect(rol(page)).toContainText("Creadora del trabajo");
+  await expect(rol(page)).toContainText("Lo hice yo");
   await expect(rol(page)).not.toContainText("PENDIENTE");
 
   // El moodboard: solo el enlace al repositorio, sin demo ni GitHub Pages.

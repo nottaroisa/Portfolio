@@ -14,7 +14,7 @@ export const perfil = {
   // Tomado del "Sobre mí" de mi CV (octubre de 2026).
   sobreMi: [
     "Estudio 2º de DAM y me oriento al desarrollo full stack, con base en Java, MySQL, HTML y CSS. Complemento el ciclo con formación propia en WordPress, IA generativa y transformación digital.",
-    "Soy creadora de contenido profesional desde 2020: he aprendido a organizarme con autonomía, a responsabilizarme del resultado final y a mejorar con cada entrega.",
+    "Soy creadora de contenido profesional desde 2020. He aprendido a organizarme con autonomía, a responsabilizarme del resultado final y a mejorar con cada entrega.",
     "La hostelería me enseñó a trabajar en equipo y a mantener la calma cuando el trabajo se acumula.",
   ],
 } as const;
@@ -25,7 +25,7 @@ export const enlaces = {
   correo: "isabellanottaro@gmail.com",
   tiktok: "https://www.tiktok.com/@SrtaJeans",
   blog: "https://blogisabellanottaro.blog",
-  // Copia del CV de octubre de 2026 sin el teléfono (public/cv-isabella-nottaro.pdf).
+  // Copia del CV del 25 de noviembre de 2026 sin el teléfono (public/cv-isabella-nottaro.pdf).
   cv: "/cv-isabella-nottaro.pdf",
 } as const;
 
@@ -56,8 +56,8 @@ export const proyectos: Proyecto[] = [
     tipo: "Web con Next.js y canvas",
     plataforma: "web",
     problema:
-      "Una web propia para presentar mis proyectos, mi experiencia y mi contenido que se recuerde: un campo de caracteres en canvas que sigue al ratón y, al hacer scroll, deja mi nombre recortado.",
-    rol: "Lo he hecho con vibe coding junto a Claude: conozco las tecnologías que usa, pero por falta de tiempo lo co-desarrollé con Claude en lugar de escribirlo todo a mano.",
+      "Una web propia para presentar mis proyectos, mi experiencia y mi contenido, con un campo de caracteres en canvas que sigue al ratón y, al hacer scroll, deja mi nombre recortado.",
+    rol: "Lo hice con vibe coding junto a Claude. Conozco las tecnologías que usa, pero por falta de tiempo no lo escribí todo a mano.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Canvas 2D", "framer-motion", "Playwright"],
     resultado: "Web estática publicada en Vercel, con modo claro y oscuro y tests de aceptación con Playwright.",
     repo: "https://github.com/nottaroisa/Portfolio",
@@ -86,7 +86,7 @@ export const proyectos: Proyecto[] = [
     plataforma: "consola",
     problema:
       "Modelar en Java un sistema de reparto: clientes, productos por categoría, pedidos con sus líneas y repartidores con estado, para la asignatura de Entornos de Desarrollo.",
-    rol: "Creadora del trabajo: lo hice yo para clase, en la asignatura de Entornos de Desarrollo.",
+    rol: "Lo hice yo, como trabajo de clase.",
     stack: ["Java", "Eclipse", "Git"],
     resultado: "Entrega con el historial de commits limpio, que refleja el proceso de trabajo real.",
     repo: "https://github.com/nottaroisa/FoodDeliveryJava",
@@ -155,7 +155,7 @@ export const experiencia: Entrada[] = [
     titulo: "Ayudante de cocina",
     lugar: "100 Montaditos",
     fechas: "Agosto – septiembre de 2025",
-    detalle: "Trabajo en equipo en un entorno de mucho volumen, manteniendo el orden y la organización.",
+    detalle: "Trabajo en equipo en un entorno de mucho volumen.",
   },
 ];
 
@@ -233,7 +233,7 @@ export const contenido = {
   meGusta: "3,4 M",
   videosPublicados: "240",
   resumen:
-    "Hago vídeos de tecnología: móviles, tablets, periféricos y trucos para el ordenador. Busco el tema, escribo el guion, lo produzco y lo publico yo, de principio a fin.",
+    "Hago vídeos de tecnología: móviles, tablets, periféricos y trucos para el ordenador. Busco el tema, escribo el guion, lo produzco y lo publico yo.",
   // Marcas con las que he trabajado: su web y los vídeos en los que salen; si la
   // colaboración no fue un vídeo, una nota.
   marcas: [
@@ -301,7 +301,6 @@ export const urlDeVideo = (v: { id: string }) => `https://www.tiktok.com/${conte
 export const comunidades = [
   {
     nombre: "WordPress",
-    papel: "Participante activa",
     detalle:
       "He participado en eventos de la comunidad: la WordCamp y diferentes meetups. También colaboro con traducciones y contribuciones, y mi blog está hecho con WordPress.",
     enlaces: [
@@ -311,7 +310,6 @@ export const comunidades = [
   },
   {
     nombre: "GPUL",
-    papel: "Participante activa",
     detalle: "He participado en charlas de GPUL, el Grupo de Programadores e Usuarios de Linux, que promueve el software libre en A Coruña.",
     enlaces: [{ texto: "gpul.org", url: "https://gpul.org/" }],
   },

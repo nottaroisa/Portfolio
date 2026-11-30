@@ -112,17 +112,17 @@ export function Secciones() {
       </section>
 
       <section aria-labelledby="experiencia">
-        <Cabecera id="experiencia" titulo="Experiencia" modelo="monitor keyboard" nota="Del CV, de lo más reciente a lo más antiguo." />
+        <Cabecera id="experiencia" titulo="Experiencia" modelo="monitor keyboard" />
         <Listado entradas={experiencia} />
       </section>
 
       <section aria-labelledby="estudios">
-        <Cabecera id="estudios" titulo="Estudios" modelo="birrete" nota="Actuales y anteriores." />
+        <Cabecera id="estudios" titulo="Estudios" modelo="birrete" />
         <Listado entradas={estudios} />
       </section>
 
       <section aria-labelledby="certificaciones">
-        <Cabecera id="certificaciones" titulo="Certificaciones" modelo="faceout-book" nota="Licencias y certificados, con su credencial cuando la tiene." />
+        <Cabecera id="certificaciones" titulo="Certificaciones" modelo="faceout-book" />
         <Listado entradas={certificaciones} />
       </section>
 
